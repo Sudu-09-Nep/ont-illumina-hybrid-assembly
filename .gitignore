@@ -1,0 +1,50 @@
+# macOS metadata
+.DS_Store
+
+# Binary / large alignment files
+*.bam
+*.bai
+*.sam
+
+# Index files
+*.bwt
+*.pac
+*.ann
+*.amb
+*.sa
+
+# Logs and stderr/stdout
+*.log
+*.err
+*.out
+
+# Large HTML/PDF/TeX reports (can regenerate)
+*.html
+*.pdf
+*.tex
+
+# Medaka / HDF5
+*.hdf
+
+# QUAST result dirs (we will selectively track key outputs later)
+quast_results*/
+
+# Do not track raw FASTQs (Snippy, general)
+results/variants/snippy/*.fastq.gz
+snippy/*.fastq.gz
+*.fastq.gz
+
+# Ignore all fastq by default
+*.fastq
+*.fastq.gz
+
+# Allow tiny example subsampled reads
+!data/intermediate/subsampled_reads/sample_01.fastq
+!data/intermediate/subsampled_reads/sample_02.fastq
+!data/intermediate/subsampled_reads/sample_03.fastq
+!data/intermediate/subsampled_reads/sample_04.fastq
+!data/intermediate/subsampled_reads/subsample.yaml
+
+# Also ignore reads_qc, raw big files
+data/raw/
+

@@ -1,0 +1,6 @@
+DateTime	2025-12-27T09:14:54
+ReadFiles	/Users/sudarshanaryal/Documents/terminal/reads_qc/illumina_2.fastq.gz /Users/sudarshanaryal/Documents/terminal/reads_qc/illumina_2.fastq.gz
+Reference	/Users/sudarshanaryal/Documents/terminal/pypolca/pypolca_1/pypolca_corrected.fasta
+ReferenceSize	5409086
+Software	snippy 4.6.0
+VariantTotal	0
