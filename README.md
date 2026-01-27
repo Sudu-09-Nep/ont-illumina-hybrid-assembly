@@ -45,7 +45,7 @@ Raw reads are preserved under the `data/` directory (or excluded via `.gitignore
 
 This workflow integrates widely used tools in bacterial genome assembly and analysis:
 
-* **fastp** – read quality control
+* **fastp and filtlong** – read quality control
 * **Autocycler** – assembly consensus generation
 * **Flye**, **Miniasm**, **Raven**, **NECAT**, **NextDenovo**, etc. – long-read assembly
 * **Medaka** – long-read polishing
@@ -178,6 +178,8 @@ Potential extensions of this project include:
 * Structural variant detection
 * Visualization of assembly graphs
 * Workflow automation using Snakemake or Nextflow
+
+I will aim to achive most in the future repositories.
 
 ---
 
